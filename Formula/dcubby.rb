@@ -4,8 +4,8 @@
 class Dcubby < Formula
   desc "Install, upgrade and run a self-hosted D-cubby digital asset library"
   homepage "https://www.d-cubby.com"
-  url "https://github.com/scervera/d-cubby/releases/download/v0.12.0/d-cubby-0.12.0.tar.gz"
-  sha256 "2300de93a9c8304cec1a3e5f02cc1d27c58c966ae347563138022f71d01628ac"
+  url "https://github.com/scervera/d-cubby/releases/download/v0.12.1/d-cubby-0.12.1.tar.gz"
+  sha256 "373bda2d41838d9094af7630508a242c59cd08bcad5a7970151d525144c39e0c"
   license "PolyForm-Noncommercial-1.0.0"
 
   def install
